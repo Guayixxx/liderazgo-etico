@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liderazgo Ético: El Poder Transformador del Liderazgo Auténtico</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: #667eea;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background: #667eea;
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 100px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+            animation: rotate 20s linear infinite;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            animation: fadeInUp 1s ease-out 0.3s both;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+            animation: fadeInUp 1s ease-out 0.6s both;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(255, 107, 107, 0.6);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 80px 0;
+            position: relative;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #333;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            border-radius: 2px;
+        }
+
+        /* Definition Section */
+        .definition {
+            background: white;
+            border-radius: 20px;
+            padding: 60px 40px;
+            margin: 40px 0;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        .definition-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .definition-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .definition-visual {
+            text-align: center;
+            font-size: 4rem;
+            color: #667eea;
+            opacity: 0.8;
+        }
+
+        /* Principles Section */
+        .principles {
+            background: white;
+        }
+
+        .principles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .principle-card {
+            background: linear-gradient(135deg, #f8f9ff 0%, #e8eeff 100%);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.1);
+            transition: all 0.3s ease;
+            border: 1px solid rgba(102, 126, 234, 0.1);
+        }
+
+        .principle-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(102, 126, 234, 0.2);
+        }
+
+        .principle-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: #667eea;
+        }
+
+        .principle-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .principle-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* Tips Section */
+        .tips {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .tips-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .tip-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .tip-card:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-5px);
+        }
+
+        .tip-number {
+            background: #ff6b6b;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .tip-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+        }
+
+        /* Footer */
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        .footer-content {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .social-links {
+            margin: 20px 0;
+        }
+
+        .social-links a {
+            color: white;
+            font-size: 1.5rem;
+            margin: 0 15px;
+            transition: color 0.3s ease;
+        }
+
+        .social-links a:hover {
+            color: #667eea;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .definition-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .principles-grid,
+            .tips-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Scroll animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Floating elements */
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">🌟 Liderazgo Ético</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#definicion">Definición</a></li>
+                <li><a href="#principios">Principios</a></li>
+                <li><a href="#consejos">Consejos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>El Poder Transformador del<br>Liderazgo Ético</h1>
+                <p>Descubre cómo el liderazgo auténtico, basado en valores y principios sólidos, puede transformar organizaciones y crear un impacto positivo en la sociedad.</p>
+                <a href="#definicion" class="cta-button">Explorar Más</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="definicion">
+        <div class="container">
+            <div class="definition fade-in">
+                <h2 class="section-title">¿Qué es el Liderazgo Ético?</h2>
+                <div class="definition-content">
+                    <div class="definition-text">
+                        <p><strong>El liderazgo ético va mucho más allá de gestionar recursos o tomar decisiones.</strong> Es un enfoque de liderazgo que se fundamenta en la autoridad moral, la integridad y el compromiso genuino con el bienestar de los equipos y la sociedad.</p>
+                        
+                        <p>Un líder ético no se limita a ejercer poder por su posición jerárquica, sino que construye su influencia a través de la credibilidad, el respeto y la admiración que genera en otros mediante su conocimiento, actitud y manera de ejercer su rol.</p>
+                        
+                        <p>Este tipo de liderazgo inspira a los equipos a trabajar no solo con eficacia, sino con integridad y con la ambición de contribuir al desarrollo de la sociedad.</p>
+                    </div>
+                    <div class="definition-visual floating">
+                        🎯
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="principios" class="principles">
+        <div class="container">
+            <h2 class="section-title">Los 7 Principios del Liderazgo Ético</h2>
+            <div class="principles-grid">
+                <div class="principle-card fade-in">
+                    <div class="principle-icon">⚖️</div>
+                    <h3>Autoridad vs Poder</h3>
+                    <p>La verdadera autoridad se basa en la credibilidad y el respeto moral, no en el poder jerárquico. Un líder ético influye a través del ejemplo y la integridad.</p>
+                </div>
+                
+                <div class="principle-card fade-in">
+                    <div class="principle-icon">🤝</div>
+                    <h3>Confianza y Transparencia</h3>
+                    <p>Construir relaciones sólidas reconociendo errores, aprendiendo de ellos y manteniendo una comunicación abierta y honesta con el equipo.</p>
+                </div>
+                
+                <div class="principle-card fade-in">
+                    <div class="principle-icon">🪞</div>
+                    <h3>Autoconocimiento</h3>
+                    <p>Antes de liderar a otros, es fundamental conocerse a uno mismo. La autenticidad y el crecimiento personal son la base del liderazgo genuino.</p>
+                </div>
+                
+                <div class="principle-card fade-in">
+                    <div class="principle-icon">🙏</div>
+                    <h3>Humildad e Inteligencia</h3>
+                    <p>Adoptar una posición de aprendizaje continuo, siendo consciente de las limitaciones propias y abierto a las perspectivas del equipo.</p>
+                </div>
+                
+                <div class="principle-card fade-in">
+                    <div class="principle-icon">⚖️</div>
+                    <h3>Gestión Equitativa</h3>
+                    <p>Reconocer, valorar y desarrollar el talento individual de cada persona, asignando roles que aprovechen sus fortalezas únicas.</p>
+                </div>
+                
+                <div class="principle-card fade-in">
+                    <div class="principle-icon">👥</div>
+                    <h3>Trabajo en Equipo</h3>
+                    <p>Fomentar la colaboración y el apoyo mutuo para alcanzar objetivos comunes, basándose en la confianza y el respeto interpersonal.</p>
+                </div>
+                
+                <div class="principle-card fade-in">
+                    <div class="principle-icon">🧠</div>
+                    <h3>Pensamiento Crítico</h3>
+                    <p>Cuestionar el status quo y promover la innovación a través de la formación continua y el desarrollo del pensamiento crítico.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="consejos" class="tips">
+        <div class="container">
+            <h2 class="section-title">Consejos Prácticos para el Liderazgo Ético</h2>
+            <div class="tips-container">
+                <div class="tip-card fade-in">
+                    <div class="tip-number">1</div>
+                    <h3>Sea Humilde, No Carismático</h3>
+                    <p>Evite el exceso de carisma que puede llevar a la autopromoción. La humildad genera más confianza y respeto a largo plazo que la simple atracción personal.</p>
+                </div>
+                
+                <div class="tip-card fade-in">
+                    <div class="tip-number">2</div>
+                    <h3>Sea Estable y Confiable</h3>
+                    <p>Demuestre que toma riesgos calculados, se adhiere a los principios organizacionales y mantiene su palabra. La consistencia es clave para generar confianza.</p>
+                </div>
+                
+                <div class="tip-card fade-in">
+                    <div class="tip-number">3</div>
+                    <h3>Practique la Modestia</h3>
+                    <p>Mantenga cierta distancia profesional. No trate de ser "el jefe divertido". Su equipo necesita saber que está ahí para su beneficio profesional.</p>
+                </div>
+                
+                <div class="tip-card fade-in">
+                    <div class="tip-number">4</div>
+                    <h3>Equilibre Análisis y Acción</h3>
+                    <p>Use datos para tomar decisiones, pero no olvide el contexto humano y el impacto en las partes interesadas. La velocidad de decisión es importante.</p>
+                </div>
+                
+                <div class="tip-card fade-in">
+                    <div class="tip-number">5</div>
+                    <h3>Manténgase Alerta</h3>
+                    <p>La vulnerabilidad aumenta con el tiempo en el cargo. Después de los primeros 6 meses, mantenga la guardia alta y busque retroalimentación continua.</p>
+                </div>
+                
+                <div class="tip-card fade-in">
+                    <div class="tip-number">6</div>
+                    <h3>Cultive la Vulnerabilidad</h3>
+                    <p>Reconozca su dependencia del equipo. Mostrar vulnerabilidad apropiada refuerza las relaciones y la sensación de seguridad en el equipo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <h3>🌟 Transformando el Mundo a Través del Liderazgo Ético</h3>
+                <p>El liderazgo ético no es solo una forma de dirigir, es una forma de vivir que impacta positivamente a las personas y la sociedad.</p>
+                <div class="social-links">
+                    <a href="#">📧</a>
+                    <a href="#">🐦</a>
+                    <a href="#">💼</a>
+                    <a href="#">📚</a>
+                </div>
+                <p>&copy; 2024 Liderazgo Ético. Inspirando cambios positivos.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Fade in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all fade-in elements
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Header background change on scroll
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.background = 'rgba(255, 255, 255, 0.98)';
+            } else {
+                header.style.background = 'rgba(255, 255, 255, 0.95)';
+            }
+        });
+
+        // Add floating animation to principle cards on hover
+        document.querySelectorAll('.principle-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-10px) scale(1.02)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+
+        // Interactive tip cards
+        document.querySelectorAll('.tip-card').forEach(card => {
+            card.addEventListener('click', function() {
+                this.style.background = 'rgba(255, 255, 255, 0.2)';
+                setTimeout(() => {
+                    this.style.background = 'rgba(255, 255, 255, 0.1)';
+                }, 200);
+            });
+        });
+    </script>
+</body>
+</html>
